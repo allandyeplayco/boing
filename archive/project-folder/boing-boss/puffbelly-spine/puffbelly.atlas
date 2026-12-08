@@ -1,0 +1,14 @@
+puffbelly.png
+size:1024,1024
+filter:Linear,Linear
+pma:false
+body
+bounds:2,2,557,440
+wing
+bounds:2,444,275,213
+arm
+bounds:796,2,172,214
+cheek
+bounds:561,2,233,235
+fire
+bounds:279,444,200,200

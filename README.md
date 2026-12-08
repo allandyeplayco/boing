@@ -2,8 +2,11 @@
 
 A slam-bounce platformer prototype. Boing bounces on his own and always moves sideways; tap anywhere to slam.
 
+## New in Playbot?
+Allan: start with `GETTING-STARTED-PLAYBOT.md`. Claude: start with `HANDOFF.md`.
+
 ## Play it
-Open `index.html` in a browser (it works on a phone too). No install or build step.
+Run `python3 -m http.server 8000` in this folder and open http://localhost:8000 (it works on a phone too). No install or build step. Opening `index.html` directly also works, but Boing's Spine animation needs the server.
 
 ## What's here
 - `index.html`: the whole game in one file.
