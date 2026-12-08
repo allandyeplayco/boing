@@ -1,5 +1,7 @@
 # Boing (working title): slam-bounce platformer prototype
 
+> New here (e.g. in Playbot)? Read `HANDOFF.md` first: who Allan is, how he works, open questions and git state. Notes below about the claude.ai "artifact" (Slam Bounce Lab) are history; it doesn't exist outside claude.ai.
+
 ## Who you're working with
 - Allan is a game artist at Playco and new to Claude Code. Explain things plainly, skip jargon, and say what he should click or run.
 - He tests on his phone. Every change has to work and feel right at portrait phone size. On a computer the game shows inside a 390×844 portrait phone frame (Feel toggle `phoneFrame`, on by default; CSS under `html.phone`, only at 600px wide and up), so he can judge it there too. Keep it on.
@@ -13,6 +15,8 @@
 - `art/boing/spine/`: Allan's Spine export (`boing.json`, `boing.atlas`, `boing.png`; JSON with packed atlas, facing right, root at the body's bottom). Animations: `air` (scrubbed by vertical speed: frame 0 = launching up, middle = apex, end = falling), `land`, `slam`, `dead`, `win`, and `summersault` (plays once, instead of `land`, when he turns around on a DOUBLE or bounces off a spring; Allan's rule 2026-11-14; `springHitT`). The game loads it with the Spine canvas runtime from jsDelivr (`SPINE_VER` in `index.html` must match his editor version). Character `Boing (Spine)` falls back to the pictures when no export is there. Over `file://` the browser blocks loading it, so test through a local web server or the artifact.
 - `docs/design-brief.md`: the design brief written for ChatGPT, which describes the mechanic and pieces in plain language. `docs/images/` holds the mechanic diagram and screenshots.
 - `levels/`: Allan's early levels, as copied level codes.
+- `archive/project-folder/`: concepts, comparisons and zips from the old claude.ai project folder (not used by the game).
+- `HANDOFF.md` (for Claude) and `GETTING-STARTED-PLAYBOT.md` (for Allan): the 2026-12-08 move to Playbot.
 
 ## The mechanic (decided; don't change without asking)
 - Boing bounces automatically and always moves sideways. One input: tap anywhere.
